@@ -1,6 +1,6 @@
 cask "loper" do
-  version "0.1.32"
-  sha256 "bef25f8f0141e82b58e7571b05f4e391141f9ae1c83b1f8839f1e32d1a53ba01"
+  version "0.1.33"
+  sha256 "ebc90688f920aebd13bb5babc43f9cf2ab68c493556048f0f23fdac3acfce1a1"
 
   url "https://github.com/nomadcodelabs/loper-releases/releases/download/v#{version}/Loper_macOS_arm64.dmg"
   name "Loper"
